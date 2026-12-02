@@ -2,3 +2,4 @@ I am learning Git.
 Git helps me track code changes. 
 Git helps me track code changes. 
 I am learning how staging works. 
+I am practising Git branches. 
